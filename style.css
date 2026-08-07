@@ -67,6 +67,7 @@ body {
 .board {
   display: grid;
   gap: 10px;
+  touch-action: none;
 }
 
 .cell {
@@ -121,6 +122,20 @@ body {
   border: 1px solid #bbb;
   background: white;
   border-radius: 8px;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+.move-controls button:disabled,
+.controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.move-controls button.suggested {
+  background: #8f7a66;
+  border-color: #8f7a66;
+  color: #f9f6f2;
+  transform: scale(1.05);
 }
 
 .status-panel {

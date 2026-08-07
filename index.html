@@ -42,23 +42,34 @@
         </select>
       </label>
 
+      <label>
+        Search Depth
+        <select id="depthInput">
+          <option value="2">2 (fastest)</option>
+          <option value="3" selected>3 (balanced)</option>
+          <option value="4">4 (strong)</option>
+          <option value="5">5 (slow)</option>
+        </select>
+      </label>
+
       <button id="resizeBtn">Resize Board</button>
       <button id="clearBtn">Clear Board</button>
       <button id="analyzeBtn">Analyze Board</button>
+      <button id="undoBtn" disabled>Undo</button>
     </section>
 
     <section class="move-controls">
-      <button id="moveUpBtn">Up</button>
-      <button id="moveLeftBtn">Left</button>
-      <button id="moveRightBtn">Right</button>
-      <button id="moveDownBtn">Down</button>
+      <button id="moveUpBtn" data-direction="up">Up</button>
+      <button id="moveLeftBtn" data-direction="left">Left</button>
+      <button id="moveRightBtn" data-direction="right">Right</button>
+      <button id="moveDownBtn" data-direction="down">Down</button>
       <button id="confirmBtn">Confirm New Tile</button>
     </section>
 
     <section class="status-panel">
       <p><strong>Phase:</strong> <span id="phaseText">edit</span></p>
       <p><strong>Status:</strong> <span id="statusText">Edit the board or analyze it.</span></p>
-      <p><strong>Score gained on last move:</strong> <span id="scoreText">0</span></p>
+      <p><strong>Score gained on last move:</strong> <span id="scoreText">0</span> &nbsp;|&nbsp; <strong>Total score:</strong> <span id="totalScoreText">0</span></p>
       <p><strong>Suggestion:</strong> <span id="bestMoveText">Not analyzed yet.</span></p>
       <p><strong>Why:</strong> <span id="reasonText">The program has not evaluated the current board yet.</span></p>
     </section>
