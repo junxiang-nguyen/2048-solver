@@ -97,8 +97,12 @@ body {
 .cell.v128 { background: #edcf72; color: #f9f6f2; font-size: 20px; }
 .cell.v256 { background: #edcc61; color: #f9f6f2; font-size: 20px; }
 .cell.v512 { background: #edc850; color: #f9f6f2; font-size: 20px; }
-.cell.v1024 { background: #edc53f; color: #f9f6f2; font-size: 18px; }
-.cell.v2048 { background: #edc22e; color: #f9f6f2; font-size: 18px; }
+.cell.v1024 { background: #edc53f; color: #f9f6f2; font-size: 16px; }
+.cell.v2048 { background: #edc22e; color: #f9f6f2; font-size: 16px; }
+.cell.v4096 { background: #3c3a32; color: #f9f6f2; font-size: 14px; }
+.cell.v8192 { background: #3c3a32; color: #f9f6f2; font-size: 14px; }
+.cell.v16384 { background: #3c3a32; color: #f9f6f2; font-size: 12px; }
+.cell.v32768 { background: #3c3a32; color: #f9f6f2; font-size: 12px; }
 
 @media (max-width: 600px) {
   .cell {
