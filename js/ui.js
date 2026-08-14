@@ -13,7 +13,18 @@ export function renderBoard(state, onCellClick) {
         cell.textContent = "0";
       } else {
         cell.textContent = value;
+        // Handle values beyond predefined classes by using the v prefix
+        // CSS will fall back gracefully if class doesn't exist
         cell.classList.add(`v${value}`);
+        
+        // For very large numbers, reduce font size further
+        if (value >= 16384) {
+          cell.style.fontSize = "10px";
+        } else if (value >= 8192) {
+          cell.style.fontSize = "11px";
+        } else if (value >= 4096) {
+          cell.style.fontSize = "12px";
+        }
       }
 
       cell.addEventListener("click", () => {
